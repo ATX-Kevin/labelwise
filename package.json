@@ -1,0 +1,6 @@
+{
+  "name": "labelwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Photo-scan food labels and get green, yellow and red flags based on your goals and family history."
+}
